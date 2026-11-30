@@ -4,3 +4,8 @@
  solve 3 array string problems on leetcode
  pratice sql
  10 backend concepts
+
+#30 nov 2026
+
+solve 3 array string problems on leetcode
+10 backend concepts
