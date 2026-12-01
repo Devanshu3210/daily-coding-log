@@ -9,3 +9,8 @@
 
 solve 3 array string problems on leetcode
 10 backend concepts
+
+1 dec 2026 
+
+solve 3 array question on leetcode
+10 backend concepts revised
