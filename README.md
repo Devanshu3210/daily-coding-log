@@ -14,3 +14,6 @@ solve 3 array string problems on leetcode
 
 solve 3 array question on leetcode
 10 backend concepts revised
+
+#start for the preparation of sap abap for interview
+day 1 target 3 modules
