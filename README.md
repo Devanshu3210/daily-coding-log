@@ -17,3 +17,8 @@ solve 3 array question on leetcode
 
 #start for the preparation of sap abap for interview
 day 1 target 3 modules
+
+3 dec 2026
+
+doing 3 array string question 
+revising mongodb
