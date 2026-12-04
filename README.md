@@ -22,3 +22,7 @@ day 1 target 3 modules
 
 doing 3 array string question 
 revising mongodb
+
+4 dec 2026 
+just another day of being anxious
+whether i will get placed this year or not
