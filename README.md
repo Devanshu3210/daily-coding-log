@@ -30,3 +30,6 @@ whether i will get placed this year or not
 11 dec 2026
 i need to get on track for the placements drive
 starting out the tutorial for sap and targeting of completing 4 hrs of lecture out of 6
+
+#13 dec 2026
+i will complete 2 day of sap study
