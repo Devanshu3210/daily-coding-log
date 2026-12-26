@@ -55,3 +55,4 @@ i will make sure in future i will be the most rich man in the group
 at highest position with most powerful with gods grace
 
 26 dec 2026
+today i am placed at hcl tech as a sap abap developer
