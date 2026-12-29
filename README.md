@@ -60,3 +60,5 @@ there is a training and after 45 days there will be another interview
 which will i clear and become a intern at hcl tech
 
 29 dec 2026
+i revised the alv report the tp 2 hcl tech , now right now i am able to write pseudocode 
+and made some paneer with the help of my friend and its a stepping for living alone and surviving in this world and able to cook on yourself and it will make me complete man that can be handsome , sporty , fitness freak , studios , techie , able to attract girls
