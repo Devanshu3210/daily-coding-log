@@ -58,3 +58,5 @@ at highest position with most powerful with gods grace
 today i am placed at hcl tech as a sap abap developer
 there is a training and after 45 days there will be another interview
 which will i clear and become a intern at hcl tech
+
+29 dec 2026
